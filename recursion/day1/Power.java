@@ -11,12 +11,12 @@ public class Power {
     }
 
 
+
     public static void main(String[] args) {
         long a=2;
         long b=5;
         long result=power(a,b);
         System.out.printf("%d ^ %d is %d",a,b,result);
     }
-
 
 }
